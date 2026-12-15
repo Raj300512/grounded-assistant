@@ -1,0 +1,108 @@
+[
+  {
+    "id": "C01",
+    "topic": "library hours",
+    "keywords": [
+      "library",
+      "open",
+      "close",
+      "hours",
+      "timing",
+      "weekdays",
+      "sunday"
+    ],
+    "text": "The library is open Monday through Saturday from 9 AM to 6 PM. It is closed on Sundays."
+  },
+  {
+    "id": "C02",
+    "topic": "library borrowing",
+    "keywords": [
+      "borrow",
+      "books",
+      "loan",
+      "return",
+      "limit",
+      "days",
+      "renew"
+    ],
+    "text": "Students may borrow up to four books for fourteen days. Renewals must be requested at the library desk."
+  },
+  {
+    "id": "C03",
+    "topic": "campus Wi-Fi",
+    "keywords": [
+      "wifi",
+      "wi-fi",
+      "internet",
+      "network",
+      "connect",
+      "wireless"
+    ],
+    "text": "Students can connect to Campus-Student Wi-Fi using their own campus account. For connectivity problems, contact the IT help desk."
+  },
+  {
+    "id": "C04",
+    "topic": "password reset",
+    "keywords": [
+      "password",
+      "reset",
+      "forgot",
+      "account",
+      "login",
+      "recover"
+    ],
+    "text": "To reset your own campus password, use the Forgot Password option on the student portal or contact the IT help desk. Never share your password."
+  },
+  {
+    "id": "C05",
+    "topic": "ID replacement",
+    "keywords": [
+      "id",
+      "card",
+      "lost",
+      "replacement",
+      "identity",
+      "replace"
+    ],
+    "text": "Lost student ID cards should be reported to the administration office. The office issues replacement cards after identity verification."
+  },
+  {
+    "id": "C06",
+    "topic": "IT help desk",
+    "keywords": [
+      "it",
+      "helpdesk",
+      "help",
+      "desk",
+      "support",
+      "technical",
+      "contact"
+    ],
+    "text": "The IT help desk is located in Room 104 and is open weekdays from 10 AM to 5 PM."
+  },
+  {
+    "id": "C07",
+    "topic": "student bus pass",
+    "keywords": [
+      "bus",
+      "pass",
+      "transport",
+      "application",
+      "apply",
+      "travel"
+    ],
+    "text": "Students can apply for a campus bus pass at the transport office with their student ID."
+  },
+  {
+    "id": "C08",
+    "topic": "attendance policy",
+    "keywords": [
+      "attendance",
+      "minimum",
+      "percentage",
+      "classes",
+      "required"
+    ],
+    "text": "Students are expected to maintain at least 75 percent attendance in each course."
+  }
+]
